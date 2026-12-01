@@ -1,0 +1,12 @@
+#+title: 1 1 4 Links
+
+
+[[https:/ya.ru][ya]]
+
+[[file:1.1.3 text-and-markup.org][other file]]
+
+
+[[*H1]]
+
+
+* H1

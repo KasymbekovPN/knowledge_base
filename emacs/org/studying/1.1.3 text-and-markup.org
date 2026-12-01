@@ -1,0 +1,35 @@
+#+title: 1 1 3 Text And Markup
+
+*Bold text*
+
+/cursiv/
+
+=std::cout << "hello world" << std::flush;=
+
+~monowidth~
+
++crossed+
+
+- 1
+- 1
+
+- [X] hello
+- [ ] 
+- [X] 
+- [ ] 
+- [X] 
+- [ ] 
+- [X]
+
+
+#+begin_src cpp
+#include <iostream>
+
+int main() {
+  std::cout << "hello" << std::endl;
+  return 0;
+}
+#+end_src
+
+#+RESULTS:
+: hello

@@ -66,7 +66,7 @@
        yaml
        (markdown +grip)
        sh
-       org
+       (org +pretty)
 
        :config
        (default +bindings +smartparens))

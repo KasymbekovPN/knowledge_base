@@ -7,7 +7,8 @@
 
 ;;; Code:
 
-(load! "lisp/user.el")
+(load! "lisp/org.el")
+(load! "lisp/user.el" )
 (load! "lisp/key.el")
 (load! "lisp/ui.el")
 (load! "lisp/magit.el")
